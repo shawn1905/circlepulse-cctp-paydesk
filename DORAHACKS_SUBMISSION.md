@@ -7,9 +7,9 @@
 `Native USDC Cross-Chain Treasury Router & ERC-4337 Gasless Paymaster Desk powered by Circle CCTP.`
 
 ## Live Links
-- **Live Demo URL (Vercel, Public HTTP 200)**: `https://circlepulse-cctp-paydesk.vercel.app`
+- **Live Demo URL (Vercel, Public HTTP 200)**: `https://circlepulse-deploy.vercel.app`
 - **Public GitHub Repository**: `https://github.com/shawn1905/circlepulse-cctp-paydesk`
-- **Live Multi-Chain API**: `https://circlepulse-cctp-paydesk.vercel.app/api/overview`
+- **Live Multi-Chain API**: `https://circlepulse-deploy.vercel.app/api/overview`
 
 ## Project Description (Copy-Paste)
 Multi-chain USDC treasuries and autonomous payment agents suffer from fragmented liquidity across L1/L2s, bridge slippage on wrapped tokens, and native-ETH gas friction on every chain.
